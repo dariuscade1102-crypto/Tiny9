@@ -1,0 +1,22 @@
+[C#]
+
+using System;
+using System.Linq;
+
+public static class Numbers
+{
+    public static int SumEven(params int[] values)
+    {
+        return values.Where(value => value % 2 == 0).Sum();
+    }
+
+    public static void Main()
+    {
+        Console.WriteLine(SumEven(1, 2, 3, 4));
+    }
+}
+
+[CODE EXPLANATION]
+The params parameter accepts a variable number of integers. LINQ filters even values before Sum
+adds them. This snippet targets a normal modern C# console environment and should be compiled in
+that environment before being treated as verified code.

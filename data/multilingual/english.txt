@@ -1,0 +1,12 @@
+[ENGLISH NATURAL LANGUAGE]
+
+TINY9 is a small experimental language model. A training example contains a short statement,
+a question, and an explanation. Clear labels help evaluation remain separate from training.
+
+Question: Why keep a validation set?
+Answer: A validation set measures whether learning transfers beyond the windows used for updates.
+If training loss falls while validation loss rises, the model is overfitting.
+
+Explanation example: The word "language" is a sequence of symbols. A tokenizer maps symbols to
+IDs, and the model learns a probability distribution for the next ID. Lower loss is evidence of
+pattern learning, not proof of reasoning or correctness.

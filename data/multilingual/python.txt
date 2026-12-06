@@ -1,0 +1,15 @@
+[PYTHON]
+
+def moving_average(values, width=3):
+    """Return simple averages for each complete sliding window."""
+    if width <= 0:
+        raise ValueError("width must be positive")
+    return [sum(values[i:i + width]) / width
+            for i in range(len(values) - width + 1)]
+
+if __name__ == "__main__":
+    print(moving_average([1, 2, 3, 4]))
+
+[CODE EXPLANATION]
+The list comprehension visits every complete window. The guard rejects an invalid width. The
+example is intentionally small; production code should also decide how to handle empty input.

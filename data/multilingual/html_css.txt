@@ -1,0 +1,27 @@
+[HTML]
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>TINY9 sample</title>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <main class="card"><h1>TINY9</h1><p>Small, measurable experiments.</p></main>
+  </body>
+</html>
+
+[CSS]
+
+:root { font-family: system-ui, sans-serif; }
+.card {
+  max-width: 32rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  border: 1px solid #999;
+}
+
+[CODE EXPLANATION]
+The HTML links a stylesheet and uses a semantic main element. The CSS centers a bounded card and
+keeps the indentation visible so formatting can be evaluated separately from meaning.

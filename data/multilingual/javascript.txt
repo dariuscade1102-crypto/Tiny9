@@ -1,0 +1,15 @@
+[JAVASCRIPT]
+
+function groupByLength(words) {
+  return words.reduce((groups, word) => {
+    const key = String(word.length);
+    (groups[key] ??= []).push(word);
+    return groups;
+  }, {});
+}
+
+console.log(groupByLength(["tiny", "nine", "code"]));
+
+[CODE EXPLANATION]
+reduce builds an object whose keys are stringified word lengths. The nullish assignment creates an
+array only when a group does not exist. This example assumes a modern JavaScript runtime.

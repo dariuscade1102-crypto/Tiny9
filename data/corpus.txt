@@ -1,0 +1,49 @@
+The little lighthouse stood at the edge of the bay. Every evening, an old keeper climbed the stairs and lit the lamp. The light turned slowly over the water, and the fishing boats followed it home. The keeper had a gray cat named Pepper, and the cat liked to sleep beside the warm lamp.
+
+One night a thick fog rolled in from the sea. The keeper rang the bell again and again. Out on the water, a small boat drifted without a compass. A girl named Mara held the oars and listened. She heard the bell, soft at first and then louder. She turned the boat toward the sound, and soon she saw the pale glow of the lighthouse. When she landed, the keeper gave her hot soup and a blanket. "The bell never lies," he said with a smile.
+
+A computer program is a list of instructions. The computer follows each instruction in order, one after another. A loop tells the computer to repeat something. A function is a named piece of a program that can be used again and again. When a program has a bug, the programmer reads the code slowly, checks each step, and fixes the mistake.
+
+A good programmer writes small functions, gives them clear names, and tests them often. A test is a little program that checks another program. If the test passes, the code works as expected. If the test fails, the programmer learns where to look. Testing is not a waste of time. It saves hours of trouble later.
+
+Numbers can be stored in memory as bits. A bit is either zero or one. Eight bits make one byte. Letters, too, are stored as numbers, so the word cat is really a short list of three small numbers. A language model reads such numbers and learns which number is likely to come next.
+
+A neural network is made of layers of numbers called weights. At first the weights are random, and the network knows nothing. During training, the network reads an example and makes a guess. The guess is compared with the right answer, and the difference is called the loss. Then the weights are changed by a tiny amount so that the loss becomes smaller. After many thousands of steps, the network gets better at its task.
+
+To predict the next letter, a model looks at the letters that came before. If it reads the letters t, h, and e, it may guess that a space comes next. If it reads q, it almost always guesses u. Nobody wrote these rules by hand. The model found them by reading text and adjusting its weights.
+
+The garden behind the school was small but full of life. In spring the children planted beans, carrots, and sunflowers. They watered the seeds every morning and watched the soil. After two weeks, tiny green leaves pushed through the dirt. The teacher, Mr. Okafor, said that patience is the secret of every gardener. By summer the sunflowers were taller than the fence, and the bees came to visit.
+
+A robot named Tock lived in a workshop full of gears and springs. Tock was built to sweep the floor, but it dreamed of making music. At night, when the workshop was quiet, it tapped a wrench on a pipe, a spoon on a jar, and a stick on a drum. Slowly it learned a rhythm. One morning the inventor heard the song and laughed with delight. "You are not just a broom," she said. "You are a musician." From that day on, Tock swept in the morning and played in the evening.
+
+The river begins as a thin stream high in the mountains. Rain and melting snow feed it, and it grows stronger as it runs downhill. It carries leaves, sand, and small stones. In the valley it slows down and spreads out wide. Fish swim in its pools, and herons stand patiently at its banks. At last the river reaches the sea and becomes part of something much larger.
+
+Maria opened the old bakery before sunrise. She mixed flour, water, salt, and yeast, and she shaped the dough with her hands. While the bread baked, the whole street smelled warm and sweet. The first customer was always the mailman, who bought a small loaf and said good morning. Maria liked her quiet work. She believed that good bread needs time, care, and a little bit of love.
+
+How does a bicycle stay upright? When it moves, the wheels spin and the rider makes tiny corrections with the handlebars. If it leans to the left, the rider steers a little to the left, and the bicycle comes back to the middle. At very slow speeds it is much harder to balance. That is why learning to ride feels wobbly at first and easy after a little practice.
+
+The moon does not make its own light. It shines because the sun lights up its surface. As the moon travels around the earth, we see different parts of the bright side. Sometimes it looks like a thin curve, sometimes like a half circle, and sometimes like a full round lamp in the sky. A full cycle takes about one month.
+
+Tom found a small brown box in the attic. It was tied with a faded ribbon and covered in dust. Inside he found a silver key, a folded map, and a note that said, "Follow the path to the oak tree." The next day he walked into the woods with the map in his hand. He crossed a stream, climbed a hill, and counted the steps until he reached the old oak. Under its roots lay a tin box, and inside the box was a letter from his grandfather. It told him to be kind, to be curious, and to never stop exploring.
+
+Winter came early that year. Snow covered the roofs and the roads, and the pond froze solid. The children brought out their sleds and slid down the long hill behind the church. Their cheeks turned red, and their laughter echoed across the white fields. At home, their mothers made cocoa and hung wet mittens by the fire.
+
+A library is a quiet place full of stories. On every shelf there are books about animals, stars, history, and far away countries. Anyone can borrow a book and take it home, as long as they bring it back. The librarian knows where everything is kept, and she is always glad to help a young reader find a new favorite.
+
+Here is a simple way to search a sorted list. Look at the middle item. If it is the one you want, you are done. If the item you want is smaller, search the left half. If it is larger, search the right half. Each step cuts the list in half, so even a list of a million items needs only about twenty steps. This idea is called binary search.
+
+Water can be a liquid, a solid, or a gas. When it is cold enough, water freezes into ice. When it is heated, water boils and turns into steam. Steam rises, cools in the sky, and forms clouds. When the clouds grow heavy, the water falls again as rain. This great circle is called the water cycle, and it has been turning for billions of years.
+
+Lena wanted to learn the violin. At first her notes squeaked and scratched, and her little brother covered his ears. But she practiced every day, even for just ten minutes. After a month the squeaks turned into simple tunes. After a year she played a whole song for her family, and everybody clapped. Lena learned that small steps, repeated every day, can take you very far.
+
+The computer in the corner of the room hummed quietly. It had a screen, a keyboard, and a small box full of chips and wires. Inside the box, a processor carried out millions of tiny steps every second. It could add numbers, compare them, and move them from place to place. By combining these simple steps in clever ways, programmers built games, music players, and many other tools.
+
+When you teach a model with only a little text, it may learn to repeat that text. When you teach it with a great deal of text, it can learn patterns that apply to new sentences it has never seen. That is why more data usually helps. A tiny model trained on a tiny book is still a fine way to learn how the machinery works, even if it will not write a novel.
+
+The market square was busy every Saturday. Farmers sold apples, onions, and fresh eggs. A man with a violin played near the fountain, and the pigeons walked between the stalls looking for crumbs. A small boy asked his father for a red balloon, and soon it floated above the crowd like a tiny sun.
+
+An owl sat on a branch and watched the dark forest. It could hear a mouse moving in the leaves far below. Without a sound, it spread its wings and glided down. Owls have soft feathers that make their flight almost silent, and their large eyes see well at night. During the day they rest in hollow trees and wait for the sun to go down.
+
+Remember to drink water, to stretch your legs, and to rest your eyes when you work for a long time. A clear mind makes better code, better stories, and better choices. Then, when you return to your desk, the problem often looks much easier than before.
+
+The end of the day came slowly over the hills. The sky turned orange, then pink, then deep blue. One by one, the stars appeared. In the village, windows glowed with yellow light, and the smell of supper drifted down the street. It was a quiet evening, and everything felt calm and right.
