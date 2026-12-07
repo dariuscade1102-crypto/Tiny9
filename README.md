@@ -193,3 +193,11 @@ more steps (see Roadmap).
 
 * Code: MIT (`LICENSE`).
 * `data/corpus.txt`: written for this project and dedicated to the public domain under CC0 1.0 (`data/DATA_LICENSE.md`).
+
+
+## CODE9 web application (Claude build brief)
+
+The implementation specification for the mobile-first CODE9 web interface is in
+[`CLAUDE_WEB_BUILD_BRIEF.md`](CLAUDE_WEB_BUILD_BRIEF.md). It describes the repository audit,
+real C++ inference integration, mobile UI, privacy/security requirements, and test acceptance
+criteria. The brief is a development specification, not a claim that a web service already exists.
